@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: correio-elegante
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MAX_USERS
+        value: 40
